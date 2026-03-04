@@ -1,6 +1,21 @@
-<!-- Título com destaque -->
-<h1 align="center">👋 Olá! Eu sou a <strong>Noemi</strong></h1>
-<h3 align="center">Desenvolvedora Full-Stack em formação | Focada em Web, Dados e Qualidade</h3>
+# Noemí Victória Pinheiro da Silva🎀
+
+<img width="1634" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/f314c702-549c-49bb-a3c8-f6aa2bc52e2f" />
+
+## Olá, eu sou a Noemí👋🏻
+### 🧠 Sobre mim
+Sou estudante de ADS e estou construindo minha trajetória como *desenvolvedora full-stack*, unindo a parte visual dos projetos com a lógica por trás das aplicações.
+
+Meus objetivos no momento:
+- 🚀 *Conseguir meu primeiro estágio*
+- 💡 Evoluir na programação todos os dias
+- 📚 Criar projetos práticos para portfólio
+
+Tenho interesse em:
+- 🔍 *Qualidade*
+- 📊 *Dados*
+- 🌐 *Desenvolvimento web*
+
 
 ---
 
@@ -13,5 +28,5 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white"/>
 
- ![GitHub Streak](https://streak-stats.demolab.com?user=noemisilva06&theme=dracula)
+ ![GitHub Streak](https://streak-stats.demolab.com?user=noemisilva06&theme=buefy)
  
